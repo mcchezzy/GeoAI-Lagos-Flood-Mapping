@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+
+# Raw satellite and geospatial data
+data/raw/
+data/processed/
+*.tif
+*.tiff
+*.jp2
+*.SAFE/
+
+# Temporary outputs
+outputs/temp/
